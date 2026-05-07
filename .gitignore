@@ -1,0 +1,25 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+
+# Raylib build artifacts
+lib/raylib-src/src/*.o
+lib/raylib-src/src/rglfw.o
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Downloaded zip
+lib/*.zip
